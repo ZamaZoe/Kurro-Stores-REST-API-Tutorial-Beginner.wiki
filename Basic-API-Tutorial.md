@@ -67,6 +67,3 @@ Making a request to our API using Insomnia
 
 If that worked and you can see your JSON, you're good to go! You've made your first API request. Now we can continue developing our REST API, remembering to always create new Requests in Insomnia and test our code as we go along!
 
-
-
-
